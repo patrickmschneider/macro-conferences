@@ -36,7 +36,7 @@
     ],
     "notes": "Papers or extended abstracts. Source gives a cutoff time but no time zone.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-09-18",
     "verification_method": "manual primary-source review",
     "health": "needs_verification",
@@ -88,7 +88,7 @@
     ],
     "notes": "Detailed abstract or draft paper. Submissions must not be under consideration at another journal; submission includes consideration for a JIE special issue.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-11-01T13:38:08+00:00",
     "verification_method": "source evidence recheck",
     "health": "needs_verification",
@@ -249,7 +249,7 @@
     ],
     "notes": "",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -304,7 +304,7 @@
     ],
     "notes": "",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -359,7 +359,7 @@
     ],
     "notes": "Papers that will be published by May 2027 are not eligible. Open to researchers without NBER affiliation.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -410,8 +410,8 @@
     ],
     "notes": "2027 meeting announced; call for papers forthcoming.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "health": "verified",
     "evidence": {
@@ -471,10 +471,10 @@
     ],
     "notes": "General paper submissions open in October 2026. Broad economics conference.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-12T22:30:10+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
-    "health": "needs_verification",
+    "health": "verified",
     "evidence": {
       "event_dates": {
         "url": "https://res.org.uk/event-listing/res2027/",
@@ -886,7 +886,7 @@
     ],
     "notes": "Attendance limited to presenters. Source contains an old notification year; no deadline inferred.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-10-06T13:26:44+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -943,7 +943,7 @@
     ],
     "notes": "Research on structural transformation and growth in low-income countries; source states submissions are closed.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-09-18",
     "verification_method": "manual primary-source review",
     "health": "needs_verification",
@@ -1097,7 +1097,7 @@
     ],
     "notes": "Attendance by invitation. No open submission call verified.",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -1147,7 +1147,7 @@
     ],
     "notes": "",
     "discovered_at": "2026-09-18",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "health": "fetch_failed",
@@ -1493,7 +1493,7 @@
     ],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1539,7 +1539,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1585,7 +1585,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1631,7 +1631,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1677,7 +1677,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1724,7 +1724,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-18T15:51:02+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-12T22:30:10+00:00",
     "verification_method": "source evidence recheck",
     "check_error": "Host refused earlier requests in this run"
@@ -1867,10 +1867,10 @@
       }
     },
     "history": [],
-    "health": "needs_verification",
+    "health": "verified",
     "discovered_at": "2026-09-18T17:21:35+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-12T22:30:10+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "e61"
   },
@@ -1966,8 +1966,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-09-18T17:21:35+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "bis-events"
   },
@@ -2291,8 +2291,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-09-18T17:21:35+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "ecb-annual",
     "supporting_urls": [
@@ -2342,8 +2342,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-09-18T17:26:23+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "boe"
   },
@@ -2665,7 +2665,7 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-09-19T11:12:48+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-11-20T15:37:42+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "nber-events",
@@ -2763,7 +2763,7 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-09-30T12:47:49+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-11-22T14:44:15+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "nber-calls",
@@ -2957,7 +2957,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-30T12:47:49+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-09-30T12:47:49+00:00",
     "verification_method": "deterministic source extraction",
     "source_id": "cepr-events",
@@ -3010,7 +3010,7 @@
     "history": [],
     "health": "fetch_failed",
     "discovered_at": "2026-09-30T12:47:49+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-10-07T13:37:41+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "cepr-events",
@@ -3060,7 +3060,7 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-09-30T12:47:49+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-09-30T12:47:49+00:00",
     "verification_method": "deterministic source extraction",
     "source_id": "cepr-events",
@@ -3290,8 +3290,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-10-22T12:06:47+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "bis-events",
     "supporting_urls": [
@@ -3430,8 +3430,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "cebra"
   },
@@ -3475,8 +3475,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "eea"
   },
@@ -3565,8 +3565,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "aea"
   },
@@ -3656,8 +3656,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "fed-board"
   },
@@ -3704,8 +3704,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "miami-macro"
   },
@@ -3800,8 +3800,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "sce",
     "supporting_urls": [
@@ -3896,8 +3896,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "laef"
   },
@@ -3942,8 +3942,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "bundesbank"
   },
@@ -4032,8 +4032,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -4077,8 +4077,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "laef"
   },
@@ -4260,7 +4260,7 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-11-22T14:44:15+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "nber-calls",
@@ -4309,8 +4309,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -4355,8 +4355,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "laef"
   },
@@ -4455,8 +4455,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -4501,8 +4501,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "laef"
   },
@@ -4645,8 +4645,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -4693,7 +4693,7 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-04T15:05:31+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "laef"
@@ -4742,8 +4742,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "ecb-annual"
   },
@@ -4794,8 +4794,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -4845,8 +4845,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -4896,8 +4896,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -4948,8 +4948,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -4999,8 +4999,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5044,8 +5044,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-16T09:13:38+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -5093,8 +5093,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-19T15:54:20+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "bis-events"
   },
@@ -5145,8 +5145,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-20T15:37:42+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "ecb-annual"
   },
@@ -5196,8 +5196,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-20T15:37:42+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5247,8 +5247,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-23T18:29:41+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5295,8 +5295,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-24T17:57:41+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "riksbank"
   },
@@ -5388,8 +5388,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-11-26T17:06:54+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "banque-france"
   },
@@ -5433,8 +5433,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-02T03:07:30+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "fed-board"
   },
@@ -5484,8 +5484,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-02T03:07:30+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5527,9 +5527,9 @@
       }
     },
     "history": [],
-    "health": "verified",
+    "health": "needs_verification",
     "discovered_at": "2026-12-05T15:47:59+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-13T21:58:21+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
@@ -5574,8 +5574,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-08T18:49:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "es"
   },
@@ -5626,8 +5626,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-08T18:49:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5677,8 +5677,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-08T18:49:50+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "feed recheck",
     "source_id": "cepr-rss"
   },
@@ -5729,8 +5729,8 @@
     "history": [],
     "health": "verified",
     "discovered_at": "2026-12-09T21:24:29+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
-    "last_verified": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "bundesbank"
   },
@@ -5775,9 +5775,147 @@
     "history": [],
     "health": "needs_verification",
     "discovered_at": "2026-12-09T21:24:29+00:00",
-    "last_checked": "2026-12-13T21:58:21+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
     "last_verified": "2026-12-09T21:24:29+00:00",
     "verification_method": "deterministic source extraction",
     "source_id": "bundesbank"
+  },
+  {
+    "id": "event-0628b637728c21",
+    "series_id": null,
+    "name": "Sixth Conference on Financial Stability – Banco de España & CEMFI",
+    "organizers": [
+      "Banco de España"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-06-17",
+    "event_end": "2027-06-18",
+    "city": null,
+    "country": null,
+    "region": null,
+    "topics": [
+      "Financial stability"
+    ],
+    "source_url": "https://www.bde.es/wbe/en/noticias-eventos/eventos/conferencias/sixth-conference-on-financial-stability--banco-de-espana--cemfi.html",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-0628b637728c21-papers",
+        "kind": "Paper submission",
+        "deadline": null,
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "unknown",
+        "source_url": "https://www.bde.es/wbe/en/noticias-eventos/eventos/conferencias/sixth-conference-on-financial-stability--banco-de-espana--cemfi.html",
+        "evidence": null
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.bde.es/wbe/en/noticias-eventos/eventos/conferencias/sixth-conference-on-financial-stability--banco-de-espana--cemfi.html",
+        "text": "17 June 2027 - 18 June 2027"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-15T02:14:59+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
+    "verification_method": "deterministic source extraction",
+    "source_id": "banco-espana"
+  },
+  {
+    "id": "event-19124a53e38d41",
+    "series_id": null,
+    "name": "11th joint European Central Bank and Bank of Canada conference – Call for papers",
+    "organizers": [
+      "European Central Bank"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-05-04",
+    "event_end": "2027-05-05",
+    "city": null,
+    "country": null,
+    "region": null,
+    "topics": [
+      "Monetary policy"
+    ],
+    "source_url": "https://www.ecb.europa.eu/press/conferences/html/20270504_Geopolitical_uncertainty_geoeconomic_fragmentation.en.html",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-19124a53e38d41-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-20",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.ecb.europa.eu/press/conferences/html/20270504_Geopolitical_uncertainty_geoeconomic_fragmentation.en.html",
+        "evidence": {
+          "url": "https://www.ecb.europa.eu/press/conferences/html/20270504_Geopolitical_uncertainty_geoeconomic_fragmentation.en.html",
+          "text": "Submission deadline: 20 January 2027"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.ecb.europa.eu/press/conferences/html/20270504_Geopolitical_uncertainty_geoeconomic_fragmentation.en.html",
+        "text": "4 and 5 May 2027"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-15T02:14:59+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
+    "verification_method": "deterministic source extraction",
+    "source_id": "ecb-annual"
+  },
+  {
+    "id": "event-bca5c401fc770c",
+    "series_id": "es",
+    "name": "2027 Australasian Econometric Society Meeting, Gold Coast, Southport, Australia",
+    "organizers": [
+      "Econometric Society"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-12-01",
+    "event_end": "2027-12-03",
+    "city": null,
+    "country": null,
+    "region": "Global",
+    "topics": [
+      "General macro"
+    ],
+    "source_url": "https://www.econometricsociety.org/regional-activities/schedule/2027/12/01/2027-Australasian-Econometric-Society-Meeting-Gold-Coast-Southport-Australia",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-bca5c401fc770c-papers",
+        "kind": "Paper submission",
+        "deadline": null,
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "unknown",
+        "source_url": "https://www.econometricsociety.org/regional-activities/schedule/2027/12/01/2027-Australasian-Econometric-Society-Meeting-Gold-Coast-Southport-Australia",
+        "evidence": null
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/12/01/2027-Australasian-Econometric-Society-Meeting-Gold-Coast-Southport-Australia",
+        "text": "take place December 1 to December 3, 2027"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-15T02:14:59+00:00",
+    "last_checked": "2026-12-15T02:14:59+00:00",
+    "last_verified": "2026-12-15T02:14:59+00:00",
+    "verification_method": "deterministic source extraction",
+    "source_id": "es"
   }
 ]
