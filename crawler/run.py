@@ -29,8 +29,15 @@ def due(record,today):
  """Recheck every third day, daily in the last week before a deadline. Fetching every known page
  every day is what gets the crawler refused by hosts such as NBER."""
  last=(record.get('last_checked') or '')[:10]
+ if record.get('health')=='needs_verification':return True
  if not last or (today-date.fromisoformat(last)).days>=3:return True
  return any(c.get('deadline') and 0<=(date.fromisoformat(c['deadline'])-today).days<=7 for c in record['calls'])
+
+def readable(html):
+ """Some sites intermittently serve an empty placeholder. That is a failed fetch, not evidence
+ that a date has disappeared from the page."""
+ if len(BeautifulSoup(html,'html.parser').get_text(' ',strip=True))<200:raise ValueError('Page empty or incomplete')
+ return html
 
 def blocked_hosts(records,today):
  """Hosts whose event pages keep failing although their listing may still load."""
@@ -111,7 +118,7 @@ def main():
     if records[i]['health']!='needs_verification':records[i]['health']='fetch_failed'
    continue
   if not args.source and not due(record,date.today()):continue
-  try:records[i]=verify(record,fetcher.get(record['source_url']),stamp)
+  try:records[i]=verify(record,readable(fetcher.get(record['source_url'])),stamp)
   except Exception as ex:
    records[i]['last_checked']=stamp
    if records[i]['health']!='needs_verification':records[i]['health']='fetch_failed'

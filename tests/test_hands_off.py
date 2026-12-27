@@ -2,7 +2,7 @@ import copy,unittest
 from datetime import date
 from crawler.extract import clean,deadline
 from crawler.reconcile import duplicate,verify
-from crawler.run import due,blocked_hosts
+from crawler.run import due,blocked_hosts,readable
 from scripts.ingest_finds import apply,check
 T=date(2026,12,27);S='2026-12-27T00:00:00+00:00'
 F=dict(name='Workshop on Household Balance Sheets',organizer='X University',url='https://x.edu/w',event_start='2027-05-20',event_end='2027-05-21',event_quote='20-21 May 2027',deadline='2027-01-29',deadline_quote='Submission deadline: 29 January 2027',topics=['Household finance'])
@@ -31,6 +31,9 @@ class Upkeep(unittest.TestCase):
  def test_recheck_pace(self):
   r=dict(last_checked='2026-12-26T00:00:00+00:00',calls=[dict(deadline='2027-03-01')]);self.assertFalse(due(r,T))
   r['calls'][0]['deadline']='2027-01-01';self.assertTrue(due(r,T))
+ def test_empty_page_is_a_failed_fetch(self):
+  with self.assertRaises(ValueError):readable('<html><body>One moment</body></html>')
+  self.assertTrue(due(dict(last_checked='2026-12-27T00:00:00+00:00',health='needs_verification',calls=[]),T))
  def test_blocked_event_pages_alert(self):
   x=dict(event_start='2027-03-01',health='fetch_failed',last_verified='2026-12-12',source_url='https://www.nber.org/a');self.assertIn('www.nber.org',blocked_hosts([x,x],T));self.assertEqual(blocked_hosts([x],T),{})
  def test_partner_titles_merge(self):
