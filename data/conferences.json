@@ -1566,12 +1566,16 @@
       {
         "id": "event-7160ce3ec751c3-papers",
         "kind": "Paper submission",
-        "deadline": null,
+        "deadline": "2027-01-21",
         "deadline_time": null,
         "deadline_timezone": null,
-        "state": "unknown",
+        "state": "open",
         "source_url": "https://www.nber.org/conferences/international-finance-and-macroeconomics-program-meeting-spring-2027",
-        "evidence": null
+        "evidence": {
+          "url": "https://www.nber.org/conferences/international-finance-and-macroeconomics-program-meeting-spring-2027",
+          "text": "consideration by 11:59 pm Eastern time on January 21, 2027",
+          "kind": "search"
+        }
       }
     ],
     "notes": "",
@@ -1582,13 +1586,20 @@
       },
       "deadline": null
     },
-    "history": [],
-    "health": "fetch_failed",
+    "history": [
+      {
+        "at": "2026-12-27T21:08:42+00:00",
+        "field": "deadline",
+        "old": null,
+        "new": "2027-01-21",
+        "evidence": "consideration by 11:59 pm Eastern time on January 21, 2027"
+      }
+    ],
+    "health": "verified",
     "discovered_at": "2026-09-18T15:51:02+00:00",
     "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-12T22:30:10+00:00",
-    "verification_method": "source evidence recheck",
-    "check_error": "Host refused earlier requests in this run"
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search"
   },
   {
     "id": "event-56cf2845d5a54d",
@@ -2770,11 +2781,11 @@
     "check_error": "Host refused earlier requests in this run"
   },
   {
-    "id": "event-c1975966ac416a",
+    "id": "event-4fffe6c53a6763",
     "series_id": null,
-    "name": "6th WE_ARE_IN Macroeconomics and Finance Conference",
+    "name": "6th WE_ARE_IN Macroeconomics and Finance Conference 2026",
     "organizers": [
-      "CEPR"
+      "European Central Bank"
     ],
     "event_type": "Conference",
     "event_start": "2026-10-22",
@@ -2785,36 +2796,37 @@
     "topics": [
       "General macro"
     ],
-    "source_url": "https://cepr.org/events/6th-wearein-macroeconomics-and-finance-conference",
+    "source_url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
     "event_state": "announced",
     "calls": [
       {
-        "id": "event-c1975966ac416a-papers",
+        "id": "event-4fffe6c53a6763-papers",
         "kind": "Paper submission",
         "deadline": null,
         "deadline_time": null,
         "deadline_timezone": null,
         "state": "unknown",
-        "source_url": "https://cepr.org/events/6th-wearein-macroeconomics-and-finance-conference",
+        "source_url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
         "evidence": null
       }
     ],
     "notes": "",
     "evidence": {
       "event_dates": {
-        "url": "https://cepr.org/events/6th-wearein-macroeconomics-and-finance-conference",
-        "text": "22 Oct 2026 - 23 Oct 2026"
-      },
-      "deadline": null
+        "url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
+        "text": "22 and Friday, 23 October 2026"
+      }
     },
     "history": [],
-    "health": "needs_verification",
-    "discovered_at": "2026-09-30T12:47:49+00:00",
+    "health": "verified",
+    "discovered_at": "2026-10-12T15:45:48+00:00",
     "last_checked": "2026-10-23T11:50:57+00:00",
-    "last_verified": "2026-09-30T12:47:49+00:00",
-    "verification_method": "deterministic source extraction",
-    "source_id": "cepr-events",
-    "check_error": "403 Client Error: Forbidden for url: https://cepr.org/events/6th-wearein-macroeconomics-and-finance-conference"
+    "last_verified": "2026-10-23T11:50:57+00:00",
+    "verification_method": "source evidence recheck",
+    "source_id": "ecb-annual",
+    "supporting_urls": [
+      "https://cepr.org/events/6th-wearein-macroeconomics-and-finance-conference"
+    ]
   },
   {
     "id": "event-19e417ff00479b",
@@ -3159,51 +3171,6 @@
     "last_verified": "2026-10-09T13:29:15+00:00",
     "verification_method": "source evidence recheck",
     "source_id": "banco-espana"
-  },
-  {
-    "id": "event-4fffe6c53a6763",
-    "series_id": null,
-    "name": "6th WE_ARE_IN Macroeconomics and Finance Conference 2026",
-    "organizers": [
-      "European Central Bank"
-    ],
-    "event_type": "Conference",
-    "event_start": "2026-10-22",
-    "event_end": "2026-10-23",
-    "city": null,
-    "country": null,
-    "region": null,
-    "topics": [
-      "General macro"
-    ],
-    "source_url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
-    "event_state": "announced",
-    "calls": [
-      {
-        "id": "event-4fffe6c53a6763-papers",
-        "kind": "Paper submission",
-        "deadline": null,
-        "deadline_time": null,
-        "deadline_timezone": null,
-        "state": "unknown",
-        "source_url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
-        "evidence": null
-      }
-    ],
-    "notes": "",
-    "evidence": {
-      "event_dates": {
-        "url": "https://www.ecb.europa.eu/press/conferences/html/20261022_we_are_in.en.html",
-        "text": "22 and Friday, 23 October 2026"
-      }
-    },
-    "history": [],
-    "health": "verified",
-    "discovered_at": "2026-10-12T15:45:48+00:00",
-    "last_checked": "2026-10-23T11:50:57+00:00",
-    "last_verified": "2026-10-23T11:50:57+00:00",
-    "verification_method": "source evidence recheck",
-    "source_id": "ecb-annual"
   },
   {
     "id": "event-4f5968855c3a33",
@@ -4337,12 +4304,16 @@
       {
         "id": "event-737f04ec374986-papers",
         "kind": "Paper submission",
-        "deadline": null,
+        "deadline": "2026-12-20",
         "deadline_time": null,
         "deadline_timezone": null,
-        "state": "unknown",
+        "state": "closed",
         "source_url": "https://laef.ucsb.edu/events/6th-labor-markets-and-macroeconomic-outcomes",
-        "evidence": null
+        "evidence": {
+          "url": "https://www.npretnar.com/conferences-organized/",
+          "text": "is open until December 20, 2026",
+          "kind": "search"
+        }
       }
     ],
     "notes": "",
@@ -4352,12 +4323,20 @@
         "text": "6th Labor Markets and Macroeconomic Outcomes Image April 16, 2027 April 17, 2027"
       }
     },
-    "history": [],
+    "history": [
+      {
+        "at": "2026-12-27T21:08:53+00:00",
+        "field": "deadline",
+        "old": null,
+        "new": "2026-12-20",
+        "evidence": "is open until December 20, 2026"
+      }
+    ],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
     "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-27T13:40:50+00:00",
-    "verification_method": "source evidence recheck",
+    "last_verified": "2026-12-27T21:08:53+00:00",
+    "verification_method": "weekly web search",
     "source_id": "laef"
   },
   {
@@ -4691,11 +4670,11 @@
       }
     },
     "history": [],
-    "health": "needs_verification",
+    "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
     "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-04T15:05:31+00:00",
-    "verification_method": "source evidence recheck",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
     "source_id": "laef"
   },
   {
@@ -4924,12 +4903,16 @@
       {
         "id": "event-18bc671d032fbe-papers",
         "kind": "Paper submission",
-        "deadline": null,
+        "deadline": "2027-01-10",
         "deadline_time": null,
         "deadline_timezone": null,
-        "state": "unknown",
+        "state": "open",
         "source_url": "https://cepr.org/events/34th-cepr-european-summer-symposium-international-macroeconomics-essim",
-        "evidence": null
+        "evidence": {
+          "url": "https://cepr.org/events/open-calls-papers",
+          "text": "Call for papers / Closing 10 Jan 2027",
+          "kind": "search"
+        }
       }
     ],
     "notes": "Dates from the CEPR events feed. Check the event page for any call for papers.",
@@ -4945,12 +4928,20 @@
         "text": "34th CEPR European Summer Symposium in International Macroeconomics (ESSIM): event_start 2027-05-26T01:00:00+0100; event_end 2027-05-28T01:00:00+0100"
       }
     },
-    "history": [],
+    "history": [
+      {
+        "at": "2026-12-27T21:08:42+00:00",
+        "field": "deadline",
+        "old": null,
+        "new": "2027-01-10",
+        "evidence": "Call for papers / Closing 10 Jan 2027"
+      }
+    ],
     "health": "verified",
     "discovered_at": "2026-11-13T14:31:50+00:00",
     "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-27T13:40:50+00:00",
-    "verification_method": "feed recheck",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
     "source_id": "cepr-rss"
   },
   {
@@ -5050,55 +5041,6 @@
     "source_id": "es"
   },
   {
-    "id": "event-c94657e4401fd0",
-    "series_id": null,
-    "name": "Call for papers: Joint BIS, BoE, ECB and IMF 11th Spillover Conference",
-    "organizers": [
-      "BIS events"
-    ],
-    "event_type": "Conference",
-    "event_start": "2027-04-27",
-    "event_end": "2027-04-28",
-    "city": null,
-    "country": null,
-    "region": null,
-    "topics": [
-      "General macro",
-      "Monetary policy",
-      "Fiscal policy",
-      "International macro",
-      "Financial stability"
-    ],
-    "source_url": "https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-and-imf-11th-spillover-conference",
-    "event_state": "announced",
-    "calls": [
-      {
-        "id": "event-c94657e4401fd0-papers",
-        "kind": "Paper submission",
-        "deadline": null,
-        "deadline_time": null,
-        "deadline_timezone": null,
-        "state": "unknown",
-        "source_url": "https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-and-imf-11th-spillover-conference",
-        "evidence": null
-      }
-    ],
-    "notes": "",
-    "evidence": {
-      "event_dates": {
-        "url": "https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-and-imf-11th-spillover-conference",
-        "text": "27–28 April 2027"
-      }
-    },
-    "history": [],
-    "health": "verified",
-    "discovered_at": "2026-11-19T15:54:20+00:00",
-    "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-27T13:40:50+00:00",
-    "verification_method": "source evidence recheck",
-    "source_id": "bis-events"
-  },
-  {
     "id": "event-743036af1c3d45",
     "series_id": null,
     "name": "11th Joint BIS, BoE, ECB and IMF Spillover Conference – Call for papers",
@@ -5148,7 +5090,10 @@
     "last_checked": "2026-12-27T13:40:50+00:00",
     "last_verified": "2026-12-27T13:40:50+00:00",
     "verification_method": "source evidence recheck",
-    "source_id": "ecb-annual"
+    "source_id": "ecb-annual",
+    "supporting_urls": [
+      "https://www.bis.org/events/20270427-call-papers-joint-bis-boe-ecb-and-imf-11th-spillover-conference"
+    ]
   },
   {
     "id": "event-0980c308d057f1",
@@ -5487,7 +5432,10 @@
     "last_checked": "2026-12-27T13:40:50+00:00",
     "last_verified": "2026-12-27T13:40:50+00:00",
     "verification_method": "feed recheck",
-    "source_id": "cepr-rss"
+    "source_id": "cepr-rss",
+    "supporting_urls": [
+      "https://www.bundesbank.de/en/bundesbank/research/conferences/13th-international-conference-on-sovereign-bond-markets-1016866"
+    ]
   },
   {
     "id": "event-2088439b895cd4",
@@ -5738,52 +5686,6 @@
     "source_id": "bundesbank"
   },
   {
-    "id": "event-05e28fb594fb70",
-    "series_id": null,
-    "name": "13th International Conference on Sovereign Bond Markets Call for papers | Submission Deadline: 15.01.2027",
-    "organizers": [
-      "Deutsche Bundesbank"
-    ],
-    "event_type": "Conference",
-    "event_start": "2027-06-07",
-    "event_end": "2027-06-08",
-    "city": null,
-    "country": null,
-    "region": null,
-    "topics": [
-      "Monetary policy",
-      "Fiscal policy"
-    ],
-    "source_url": "https://www.bundesbank.de/en/bundesbank/research/conferences/13th-international-conference-on-sovereign-bond-markets-1016866",
-    "event_state": "announced",
-    "calls": [
-      {
-        "id": "event-05e28fb594fb70-papers",
-        "kind": "Paper submission",
-        "deadline": null,
-        "deadline_time": null,
-        "deadline_timezone": null,
-        "state": "unknown",
-        "source_url": "https://www.bundesbank.de/en/bundesbank/research/conferences/13th-international-conference-on-sovereign-bond-markets-1016866",
-        "evidence": null
-      }
-    ],
-    "notes": "",
-    "evidence": {
-      "event_dates": {
-        "url": "https://www.bundesbank.de/en/bundesbank/research/conferences/13th-international-conference-on-sovereign-bond-markets-1016866",
-        "text": "13th International Conference on Sovereign Bond Markets Call for papers | Submission Deadline: 15.01.2027 07.06.2027 – 08.06.2027"
-      }
-    },
-    "history": [],
-    "health": "needs_verification",
-    "discovered_at": "2026-12-09T21:24:29+00:00",
-    "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-09T21:24:29+00:00",
-    "verification_method": "deterministic source extraction",
-    "source_id": "bundesbank"
-  },
-  {
     "id": "event-0628b637728c21",
     "series_id": null,
     "name": "Sixth Conference on Financial Stability – Banco de España & CEMFI",
@@ -5838,9 +5740,9 @@
     "event_type": "Conference",
     "event_start": "2027-05-04",
     "event_end": "2027-05-05",
-    "city": null,
-    "country": null,
-    "region": null,
+    "city": "Frankfurt",
+    "country": "Germany",
+    "region": "Europe",
     "topics": [
       "Monetary policy"
     ],
@@ -5874,7 +5776,10 @@
     "last_checked": "2026-12-27T13:40:50+00:00",
     "last_verified": "2026-12-27T13:40:50+00:00",
     "verification_method": "source evidence recheck",
-    "source_id": "ecb-annual"
+    "source_id": "ecb-annual",
+    "supporting_urls": [
+      "https://cepr.org/events/call-papers-11th-joint-european-central-bank-and-bank-canada-conference"
+    ]
   },
   {
     "id": "event-bca5c401fc770c",
@@ -5967,54 +5872,407 @@
     "source_id": "fed-board"
   },
   {
-    "id": "event-29d514f40107f5",
+    "id": "event-6a01f07facdcef",
     "series_id": null,
-    "name": "Call for papers: 11th joint European Central Bank and Bank of Canada conference",
+    "name": "Workshop in Empirical Macroeconomics 2027: Business Cycles in a Turbulent Macroeconomic Environment",
     "organizers": [
-      "CEPR"
+      "University of Innsbruck / Liechtenstein Institute / Johannes Kepler University Linz"
     ],
-    "event_type": "Conference",
-    "event_start": "2027-05-04",
-    "event_end": "2027-05-05",
-    "city": "Frankfurt",
-    "country": "Germany",
+    "event_type": "Workshop",
+    "event_start": "2027-03-18",
+    "event_end": "2027-03-19",
+    "city": "Bendern",
+    "country": "Liechtenstein",
     "region": "Europe",
     "topics": [
-      "Monetary policy"
+      "General macro",
+      "Business cycles"
     ],
-    "source_url": "https://cepr.org/events/call-papers-11th-joint-european-central-bank-and-bank-canada-conference",
+    "source_url": "https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/workshop-in-empirical-macroeconomics-2027/",
     "event_state": "announced",
     "calls": [
       {
-        "id": "event-29d514f40107f5-papers",
+        "id": "event-6a01f07facdcef-papers",
         "kind": "Paper submission",
-        "deadline": null,
+        "deadline": "2027-01-08",
         "deadline_time": null,
         "deadline_timezone": null,
-        "state": "unknown",
-        "source_url": "https://cepr.org/events/call-papers-11th-joint-european-central-bank-and-bank-canada-conference",
-        "evidence": null
+        "state": "open",
+        "source_url": "https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/workshop-in-empirical-macroeconomics-2027/",
+        "evidence": {
+          "url": "https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/workshop-in-empirical-macroeconomics-2027/",
+          "text": "We invite full papers for submission until January 8, 2027",
+          "kind": "search"
+        }
       }
     ],
-    "notes": "Dates from the CEPR events feed. Check the event page for any call for papers.",
+    "notes": "",
     "evidence": {
       "event_dates": {
-        "url": "https://cepr.org/rss/events",
-        "kind": "feed",
-        "item_url": "https://cepr.org/events/call-papers-11th-joint-european-central-bank-and-bank-canada-conference",
-        "values": {
-          "event_start": "2027-05-04T01:00:00+0100",
-          "event_end": "2027-05-05T01:00:00+0100"
-        },
-        "text": "Call for papers: 11th joint European Central Bank and Bank of Canada conference: event_start 2027-05-04T01:00:00+0100; event_end 2027-05-05T01:00:00+0100"
+        "url": "https://www.uibk.ac.at/en/econstat/research/lectures-and-workshops/workshop-in-empirical-macroeconomics-2027/",
+        "text": "March 18-19, 2027",
+        "kind": "search"
       }
     },
     "history": [],
     "health": "verified",
-    "discovered_at": "2026-12-17T13:30:22+00:00",
-    "last_checked": "2026-12-27T13:40:50+00:00",
-    "last_verified": "2026-12-27T13:40:50+00:00",
-    "verification_method": "feed recheck",
-    "source_id": "cepr-rss"
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-f98c34498afe04",
+    "series_id": null,
+    "name": "St Andrews Workshop in Macroeconomics 2027",
+    "organizers": [
+      "University of St Andrews"
+    ],
+    "event_type": "Workshop",
+    "event_start": "2027-05-20",
+    "event_end": "2027-05-21",
+    "city": "St Andrews",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "topics": [
+      "General macro",
+      "Monetary policy"
+    ],
+    "source_url": "https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-f98c34498afe04-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-29",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/",
+        "evidence": {
+          "url": "https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/",
+          "text": "Submission deadline: 29 January 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://macroeconomics.wp.st-andrews.ac.uk/macro-workshop/",
+        "text": "20-21 May 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-e28d235f7e6652",
+    "series_id": null,
+    "name": "Household Finance using Financial Transaction Data",
+    "organizers": [
+      "Copenhagen Business School"
+    ],
+    "event_type": "Workshop",
+    "event_start": "2027-05-31",
+    "event_end": "2027-06-01",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "region": "Europe",
+    "topics": [
+      "Household finance"
+    ],
+    "source_url": "https://www.cbs.dk/en/latest/call-papers-household-finance-using-financial-transaction-data",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-e28d235f7e6652-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-02-07",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.cbs.dk/en/latest/call-papers-household-finance-using-financial-transaction-data",
+        "evidence": {
+          "url": "https://www.cbs.dk/en/latest/call-papers-household-finance-using-financial-transaction-data",
+          "text": "The submission deadline is February 7, 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.cbs.dk/en/latest/call-papers-household-finance-using-financial-transaction-data",
+        "text": "May 31 – June 1 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-aee4c352336668",
+    "series_id": null,
+    "name": "23rd EUROFRAME Conference: The Future of Money and Finance in Europe",
+    "organizers": [
+      "EUROFRAME Network"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-06-11",
+    "event_end": null,
+    "city": "Bologna",
+    "country": "Italy",
+    "region": "Europe",
+    "topics": [
+      "Monetary policy",
+      "Fiscal policy"
+    ],
+    "source_url": "https://www.euroframe.org/news/euroframe-conference-2027-call-for-papers.html",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-aee4c352336668-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-02-15",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.euroframe.org/news/euroframe-conference-2027-call-for-papers.html",
+        "evidence": {
+          "url": "https://www.euroframe.org/news/euroframe-conference-2027-call-for-papers.html",
+          "text": "Submissions deadline: 15 February 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.euroframe.org/news/euroframe-conference-2027-call-for-papers.html",
+        "text": "will be held on 11 June 2027 in Bologna",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-4368919fc8ff07",
+    "series_id": null,
+    "name": "4th Workshop of the East and South-East Asian Macroeconomic Society (WESEAMS)",
+    "organizers": [
+      "East and South-East Asian Macroeconomic Society / Tsinghua University"
+    ],
+    "event_type": "Workshop",
+    "event_start": "2027-04-17",
+    "event_end": "2027-04-18",
+    "city": "Beijing",
+    "country": "China",
+    "region": "Asia",
+    "topics": [
+      "General macro"
+    ],
+    "source_url": "https://www.ausmacro.com/751-2/",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-4368919fc8ff07-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-31",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.ausmacro.com/751-2/",
+        "evidence": {
+          "url": "https://www.ausmacro.com/751-2/",
+          "text": "The submission deadline is 31 January 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.ausmacro.com/751-2/",
+        "text": "17–18 April 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-04345b6612004c",
+    "series_id": null,
+    "name": "22nd International Conference on Pensions, Insurance, and Savings",
+    "organizers": [
+      "Pensions Institute / University of Salerno"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-05-27",
+    "event_end": "2027-05-28",
+    "city": "Fisciano",
+    "country": "Italy",
+    "region": "Europe",
+    "topics": [
+      "Pensions and retirement"
+    ],
+    "source_url": "https://www.pensions-institute.org/wp-content/uploads/22-International-Conference-on-Pensions-Insurance-and-Savings-05-2027.pdf",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-04345b6612004c-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-29",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.pensions-institute.org/wp-content/uploads/22-International-Conference-on-Pensions-Insurance-and-Savings-05-2027.pdf",
+        "evidence": {
+          "url": "https://www.pensions-institute.org/wp-content/uploads/22-International-Conference-on-Pensions-Insurance-and-Savings-05-2027.pdf",
+          "text": "29, January 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.pensions-institute.org/wp-content/uploads/22-International-Conference-on-Pensions-Insurance-and-Savings-05-2027.pdf",
+        "text": "Conference dates: May 27th-28th 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-4d5c506ea78a0b",
+    "series_id": null,
+    "name": "RFBerlin-CEPR Annual Symposium in Labour Economics 2027",
+    "organizers": [
+      "RFBerlin / CEPR"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-06-10",
+    "event_end": "2027-06-11",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "topics": [
+      "Labour macro",
+      "Growth"
+    ],
+    "source_url": "https://cepr.org/events/open-calls-papers#rfberlin-labour-2027",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-4d5c506ea78a0b-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-31",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://cepr.org/events/open-calls-papers#rfberlin-labour-2027",
+        "evidence": {
+          "url": "https://cepr.org/events/open-calls-papers#rfberlin-labour-2027",
+          "text": "Call for papers / Closing 31 Jan 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://cepr.org/events/open-calls-papers#rfberlin-labour-2027",
+        "text": "10 Jun 2027 - 11 Jun 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
+  },
+  {
+    "id": "event-1841a75fe877d0",
+    "series_id": null,
+    "name": "2027 Stanford Financial Education Symposium",
+    "organizers": [
+      "Stanford Initiative for Financial Decision-Making"
+    ],
+    "event_type": "Conference",
+    "event_start": "2027-04-08",
+    "event_end": "2027-04-09",
+    "city": "Stanford",
+    "country": "United States",
+    "region": "North America",
+    "topics": [
+      "Household finance"
+    ],
+    "source_url": "https://www.aeaweb.org/news/call-for-papers-stanford-initiative-oct-26-2026",
+    "event_state": "announced",
+    "calls": [
+      {
+        "id": "event-1841a75fe877d0-papers",
+        "kind": "Paper submission",
+        "deadline": "2027-01-31",
+        "deadline_time": null,
+        "deadline_timezone": null,
+        "state": "open",
+        "source_url": "https://www.aeaweb.org/news/call-for-papers-stanford-initiative-oct-26-2026",
+        "evidence": {
+          "url": "https://www.aeaweb.org/news/call-for-papers-stanford-initiative-oct-26-2026",
+          "text": "The deadline for submissions is January 31, 2027",
+          "kind": "search"
+        }
+      }
+    ],
+    "notes": "",
+    "evidence": {
+      "event_dates": {
+        "url": "https://www.aeaweb.org/news/call-for-papers-stanford-initiative-oct-26-2026",
+        "text": "will take place on April 8-9, 2027",
+        "kind": "search"
+      }
+    },
+    "history": [],
+    "health": "verified",
+    "discovered_at": "2026-12-27T21:08:42+00:00",
+    "last_checked": "2026-12-27T21:08:42+00:00",
+    "last_verified": "2026-12-27T21:08:42+00:00",
+    "verification_method": "weekly web search",
+    "source_id": "web-search"
   }
 ]

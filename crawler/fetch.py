@@ -15,7 +15,7 @@ class Fetcher:
   # After two refusals a host is skipped for the rest of the run: retrying a bot wall only
   # adds load and can get the host's open feeds blocked too.
   if self.refused.get(host,0)>=2: raise ValueError('Host refused earlier requests in this run')
-  delay=max(0,0.5-(time.monotonic()-self.last.get(host,0)))
+  delay=max(0,2-(time.monotonic()-self.last.get(host,0)))
   if delay: time.sleep(delay)
   p=self.cache/(hashlib.sha256(url.encode()).hexdigest()+'.json')
   old=json.loads(p.read_text()) if p.exists() else {}

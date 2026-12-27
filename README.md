@@ -29,15 +29,18 @@ python scripts/build.py
 
 The daily workflow targets 06:23 UTC and also supports manual dispatch. It validates before committing and deploying. No model API or paid service is used. Network failures are isolated, retain known records, and appear in the published source status. Pages deployments use GitHub Actions; ordinary code pushes also test and deploy.
 
-### Alerts
+### Weekly search and unattended operation
 
-Each run writes `alerts` to `data/run-status.json`, and the workflow keeps one GitHub issue (“Conference tracker needs attention”) in step with them. GitHub emails you when the issue opens or gains a comment. It comments only when a new alert appears and closes itself when alerts clear. An alert means one of:
+The tracker is designed to run without its owner. A scheduled Claude task follows `docs/weekly-search.md` each week: it searches the web for calls the crawler cannot see, adds them with `python scripts/ingest_finds.py finds.json`, and repairs broken sources. The script accepts a find only with an organiser link and quoted text containing the claimed dates; conflicts are flagged, never overwritten.
+
+Each daily run writes `alerts` to `data/run-status.json` for the weekly task to act on. No issue or email is raised. An alert means one of:
 
 - a source has failed three runs in a row;
+- two or more upcoming event pages on one host have been unreadable for five days, even if its listing loads;
 - a call listed in `data/benchmark.json` is missing before its deadline or event;
 - no new event has been added for 30 days.
 
-`last_successful_run` advances when at least 75% of sources fetch, so a stalled pipeline shows on the page.
+Known event pages are rechecked every third day, and daily in the last week before a deadline, to keep request volumes low. Events with an unknown or disputed deadline appear in a separate “Deadline not confirmed” list.
 
 ## Current scope and limits
 

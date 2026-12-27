@@ -10,7 +10,7 @@ from .fetch import Fetcher
 from .extract import clean,discover,extract,topics
 from .research_events import discover_research,extract_research
 from .feeds import parse_rss,relevant,feed_record,verify_feed
-from .reconcile import verify,duplicate
+from .reconcile import verify,duplicate,consolidate
 from .validate import validate
 
 ALERT_AFTER=3        # consecutive failed runs before a source raises an alert
@@ -24,6 +24,22 @@ def round_robin(groups):
   for q in list(queues):
    yield q.popleft()
    if not q:queues.remove(q)
+
+def due(record,today):
+ """Recheck every third day, daily in the last week before a deadline. Fetching every known page
+ every day is what gets the crawler refused by hosts such as NBER."""
+ last=(record.get('last_checked') or '')[:10]
+ if not last or (today-date.fromisoformat(last)).days>=3:return True
+ return any(c.get('deadline') and 0<=(date.fromisoformat(c['deadline'])-today).days<=7 for c in record['calls'])
+
+def blocked_hosts(records,today):
+ """Hosts whose event pages keep failing although their listing may still load."""
+ groups={}
+ for r in records:
+  if (r.get('event_start') or '')<today.isoformat() or r['health']!='fetch_failed':continue
+  if (today-date.fromisoformat((r.get('last_verified') or '2000-01-01')[:10])).days<5:continue
+  groups.setdefault(r['source_url'].split('/')[2],[]).append(r)
+ return {h:x for h,x in groups.items() if len(x)>=2}
 
 def urls_of(r):return {r['source_url'].rstrip('/'),*[u.rstrip('/') for u in r.get('supporting_urls',[])]}
 
@@ -94,6 +110,7 @@ def main():
     records[i]['last_checked']=stamp
     if records[i]['health']!='needs_verification':records[i]['health']='fetch_failed'
    continue
+  if not args.source and not due(record,date.today()):continue
   try:records[i]=verify(record,fetcher.get(record['source_url']),stamp)
   except Exception as ex:
    records[i]['last_checked']=stamp
@@ -131,6 +148,7 @@ def main():
     next(x for x in statuses if x['id']==source['id'])['published']+=1
    pending_by_url.pop(url,None)
   except Exception as ex:pending(str(ex)[:180])
+ records=consolidate(records)
  validate(records);write('data/conferences.json',records);write('data/candidates.json',list(pending_by_url.values()))
  # Health. A scoped pilot must not erase other institutions' reports; disabled sources drop out.
  merged={s['id']:s for s in old_status.get('sources',[]) if s['id'] in enabled}
@@ -148,6 +166,7 @@ def main():
  latest_added=max((r.get('discovered_at') or '' for r in records),default='')
  alerts=[{'key':f"source:{s['id']}",'text':f"{s['name']} has failed every run since {s.get('failing_since') or 'an earlier run'} ({s.get('error','unknown error')[:120]})"} for s in sources if s.get('consecutive_failures',0)>=ALERT_AFTER]
  alerts+=[{'key':f"benchmark:{b['url']}",'text':f"Known call not found: {b['name']} ({b['url']})"} for b in bench if not b['found'] and max(b['deadline'] or '',b['event_start'] or '')>=today]
+ alerts+=[{'key':f'host:{h}','text':f'{len(x)} upcoming event pages on {h} have not been readable for at least 5 days.'} for h,x in blocked_hosts(records,date.today()).items()]
  if latest_added and datetime.fromisoformat(latest_added).date()<date.today()-timedelta(days=QUIET_DAYS):
   alerts.append({'key':'quiet','text':f'No new event has been added since {latest_added[:10]}; discovery may have stopped working.'})
  ok_share=sum(s['state']=='ok' for s in statuses)/max(1,len(statuses));scoped=bool(args.source or args.group)
@@ -155,6 +174,6 @@ def main():
  write('data/run-status.json',dict(state=state,last_run=stamp,
   last_successful_run=stamp if not scoped and ok_share>=HEALTHY_SHARE else old_status.get('last_successful_run'),
   last_added=latest_added or None,sources=sources,added=published,verified=checked,alerts=alerts if not scoped else old_status.get('alerts',[]),benchmark=bench,
-  message=f'{checked} event records verified; {published} added in latest run. {failed} of {len(sources)} sources failed their latest check. Discovery uses supported event dates; document-only and ambiguous announcements remain unpublished leads.'))
+  message=f'{checked} event records rechecked; {published} added in latest run. {failed} of {len(sources)} sources failed their latest check. Discovery uses supported event dates; document-only and ambiguous announcements remain unpublished leads.'))
  print(f'{state}: {checked} verified, {published} added, {failed} failed sources, {len(alerts)} alerts')
 if __name__=='__main__':main()

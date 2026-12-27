@@ -14,6 +14,15 @@ export function actionable(event,call,now=new Date()){
  // A call that opens later but already states its deadline is actionable too; the table labels it.
  return ['open','not_yet_open'].includes(effectiveState(call,now)) && !!call.deadline && event.health!=='needs_verification' && event.event_state==='announced' && age<=14;
 }
+// Upcoming events that may be taking papers but whose deadline is unknown, disputed or no longer
+// freshly verified. Shown separately and labelled, rather than hidden. Calls for events less than
+// 45 days away have almost always closed.
+export function unconfirmed(event,call,now=new Date()){
+ if(event.event_state!=='announced'||!event.event_start||actionable(event,call,now)) return false;
+ const today=now.toISOString().slice(0,10);
+ if(call.deadline) return call.deadline>=today && ['open','not_yet_open'].includes(effectiveState(call,now));
+ return ['unknown','not_yet_open'].includes(call.state) && (new Date(event.event_start)-now)/86400000>=45;
+}
 export function filtered(items,{search='',topic='',region='',organizer=''}={}){
  const words=search.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
  return items.filter(r=>words.every(w=>[r.name,...r.topics,...(r.organizers||[r.organizer]),r.city||'',r.country||''].join(' ').toLocaleLowerCase().includes(w)) && (!topic||r.topics.includes(topic)) && (!region||r.region===region) && (!organizer||(r.organizers||[r.organizer]).includes(organizer)));

@@ -12,7 +12,7 @@ ORD=r'(?:st|nd|rd|th)?'
 NOT_EVENT=re.compile(r'deadline|submi|\bdue\b|registr|register|notif|accept|decision|posted|published|updated|closes|\bapply|applications?\b|until|by\s*$',re.I)
 # Day-month-year with a month name, month-day-year, or the dotted European form 18.03.2027.
 # Slashed numeric dates are ambiguous between US and European order and never qualify.
-DATE=re.compile(rf'\b(?:(?P<d>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m>{M})\s*,?\s*(?P<y>20\d{{2}})|(?P<m2>{M})\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s*(?P<y2>20\d{{2}})|(?<![\d.])(?P<d3>\d{{1,2}})\.(?P<mo3>\d{{1,2}})\.(?P<y3>20\d{{2}})(?![\d.]))\b',re.I)
+DATE=re.compile(rf'\b(?:(?P<d>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<m>{M})\s*,?\s*(?P<y>20\d{{2}})|(?P<m2>{M})\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s*(?P<y2>20\d{{2}})|(?<![\d.])(?P<d3>\d{{1,2}})\.(?P<mo3>\d{{1,2}})\.(?P<y3>20\d{{2}})(?![\d.]))\b',re.I)
 def dates(text):
  result=[]
  for m in DATE.finditer(text):
@@ -31,6 +31,8 @@ def clean(html):
   for x in inner.select('script,style,noscript,template'):x.decompose()
   body=inner.find('body') or inner
   del tag['data-code'];tag.clear();tag.append(body)
+ # A struck-through date is a superseded one.
+ for tag in s.select('s,del,strike'):tag.decompose()
  main=s.find('main') or s.find('article') or s
  h=main.find('h1') or s.find('h1')
  meta=s.find('meta',property='og:title')
@@ -49,18 +51,26 @@ def clean(html):
 
 def deadline(text):
  # Bound each clause to its first explicit date. A registration deadline never qualifies.
- anchors=r'(?:submission deadline(?:\s+is)?|deadline for (?:paper )?submissions(?:\s+is|\s+was)?|(?:papers?|abstracts?)\s+(?:must be |should be |to be )?(?:uploaded|submitted)|submit\s+(?:a |your |the )?(?:paper|abstract)|upload a pdf|(?:email|send) (?:a )?draft of (?:their|your) paper|closes)'
- hits=[]
+ anchors=r'(?:submissions? deadline(?:\s+is)?|deadline for (?:the )?(?:full |extended )?(?:paper |abstract )?submissions?(?:\s+is|\s+was)?|deadline for submitting|(?:for|accept(?:ing)?) submissions? until|open until|closing|(?:papers?|abstracts?)\s+(?:must be |should be |to be )?(?:uploaded|submitted)|submit\s+(?:a |your |the )?(?:paper|abstract)|upload a pdf|(?:email|send) (?:a )?draft of (?:their|your) paper|closes)'
+ hits=[];extended=set()
  for m in re.finditer(anchors,text,re.I):
   if re.search(r'registration|booking|notification',text[max(0,m.start()-35):m.start()],re.I): continue
+  # These phrases are generic: the words just before must be about a call for papers.
+  if m.group().lower() in ('open until','closing') and not re.search(r'call for papers|submissions?\b',text[max(0,m.start()-120):m.start()],re.I): continue
   clause=text[m.start():m.end()+180]
   ds=list(DATE.finditer(clause))
   if not ds: continue
   first=ds[0]; snippet=clause[:first.end()]
   if re.search(r'\bregistration\b',snippet,re.I): continue
   vals=dates(snippet)
-  if vals: hits.append((vals[0][0],snippet))
+  if vals:
+   hits.append((vals[0][0],snippet))
+   near=text[max(0,m.start()-25):m.start()+first.end()+25]
+   if re.search(r'\bextended\b|new deadline',near,re.I): extended.add(vals[0][0])
  values={d for d,_ in hits}
+ # Old and new dates side by side are not a conflict when the page labels the later one extended.
+ if len(values)>1 and extended=={max(values)}:
+  hits=[h for h in hits if h[0]==max(values)];values={max(values)}
  if len(values)!=1: return None,None,'conflict' if values else 'missing'
  return hits[0][0],hits[0][1],'supported'
 
